@@ -5,7 +5,7 @@
 A little kingfisher that lives on your Windows desktop. It flies around, perches on your open windows, dives for fish, preens, sings and falls asleep. Add more and you have a flock of up to ten.
 
 It is a modern tribute to the desktop pets of the 1990s: one small exe, nothing to install.
-
+<a href="https://www.buymeacoffee.com/mrxbd" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"></a>
 ## Download
 
 1. Get `Kingfisher.exe` from the [latest release](https://github.com/daluwarsajib/Kingfisher-Desktop/releases/latest).
